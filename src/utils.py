@@ -38,7 +38,11 @@ def minutes_to_time(minutes: int) -> time:
     - hours = minutes // 60
     - mins = minutes % 60
     """
-    pass
+    t.hour = minutes // 60
+    t.minutes = minutes % 60
+    string = str(t.hours, ":", t.minutes)
+    formatted = datetime.strptime(string_time, '%H:%M')
+    return 
 
 
 def format_slot(start: time, end: time) -> str:
